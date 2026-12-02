@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "compute": "bf16 activations, quantized weights dequantized to bf16, letter logits in fp32",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "n": 1000,
+  "mmlu_indices_sha256": "678686d2597e5837cd1f8376033dc228c6b6765afef93659ee6bf43c291230be",
+  "sample": "random.Random(0).sample of cais/mmlu all/test",
+  "torch": "2.15.0+cpu"
+ },
+ "summary": {
+  "bf16-dot": {
+   "acc": 0.639,
+   "flips_vs_bf16": 0,
+   "right_to_wrong": 0,
+   "wrong_to_right": 0
+  },
+  "bf16-paren": {
+   "acc": 0.625,
+   "flips_vs_bf16": 37,
+   "right_to_wrong": 21,
+   "wrong_to_right": 7
+  },
+  "fp8-dot": {
+   "acc": 0.64,
+   "flips_vs_bf16": 47,
+   "right_to_wrong": 15,
+   "wrong_to_right": 16
+  },
+  "nvfp4-dot": {
+   "acc": 0.613,
+   "flips_vs_bf16": 143,
+   "right_to_wrong": 63,
+   "wrong_to_right": 37
+  },
+  "mxfp4-dot": {
+   "acc": 0.597,
+   "flips_vs_bf16": 224,
+   "right_to_wrong": 93,
+   "wrong_to_right": 51
+  },
+  "int4-dot": {
+   "acc": 0.517,
+   "flips_vs_bf16": 411,
+   "right_to_wrong": 213,
+   "wrong_to_right": 91
+  }
+ }
+}

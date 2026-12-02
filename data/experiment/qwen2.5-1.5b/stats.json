@@ -1,0 +1,122 @@
+{
+ "bf16-dot": {
+  "acc": 0.591,
+  "answers_changed": 0,
+  "changed_rate": 0.0,
+  "changed_ci95": [
+   0.0,
+   0.0038
+  ],
+  "dutta_flips": 0,
+  "dutta_flip_rate": 0.0,
+  "dutta_flip_ci95": [
+   0.0,
+   0.0038
+  ],
+  "right_to_wrong": 0,
+  "wrong_to_right": 0,
+  "mcnemar_p": 1.0,
+  "confident_n": 726,
+  "confident_changed": 0
+ },
+ "bf16-paren": {
+  "acc": 0.594,
+  "answers_changed": 63,
+  "changed_rate": 0.063,
+  "changed_ci95": [
+   0.0495,
+   0.0798
+  ],
+  "dutta_flips": 39,
+  "dutta_flip_rate": 0.039,
+  "dutta_flip_ci95": [
+   0.0287,
+   0.0529
+  ],
+  "right_to_wrong": 18,
+  "wrong_to_right": 21,
+  "mcnemar_p": 0.7493,
+  "confident_n": 726,
+  "confident_changed": 2
+ },
+ "fp8-dot": {
+  "acc": 0.582,
+  "answers_changed": 43,
+  "changed_rate": 0.043,
+  "changed_ci95": [
+   0.0321,
+   0.0574
+  ],
+  "dutta_flips": 27,
+  "dutta_flip_rate": 0.027,
+  "dutta_flip_ci95": [
+   0.0186,
+   0.039
+  ],
+  "right_to_wrong": 18,
+  "wrong_to_right": 9,
+  "mcnemar_p": 0.1221,
+  "confident_n": 726,
+  "confident_changed": 5
+ },
+ "nvfp4-dot": {
+  "acc": 0.547,
+  "answers_changed": 171,
+  "changed_rate": 0.171,
+  "changed_ci95": [
+   0.1489,
+   0.1956
+  ],
+  "dutta_flips": 112,
+  "dutta_flip_rate": 0.112,
+  "dutta_flip_ci95": [
+   0.0939,
+   0.1331
+  ],
+  "right_to_wrong": 78,
+  "wrong_to_right": 34,
+  "mcnemar_p": 0.0,
+  "confident_n": 726,
+  "confident_changed": 57
+ },
+ "mxfp4-dot": {
+  "acc": 0.549,
+  "answers_changed": 235,
+  "changed_rate": 0.235,
+  "changed_ci95": [
+   0.2098,
+   0.2623
+  ],
+  "dutta_flips": 156,
+  "dutta_flip_rate": 0.156,
+  "dutta_flip_ci95": [
+   0.1348,
+   0.1798
+  ],
+  "right_to_wrong": 99,
+  "wrong_to_right": 57,
+  "mcnemar_p": 0.001,
+  "confident_n": 726,
+  "confident_changed": 105
+ },
+ "int4-dot": {
+  "acc": 0.525,
+  "answers_changed": 312,
+  "changed_rate": 0.312,
+  "changed_ci95": [
+   0.284,
+   0.3414
+  ],
+  "dutta_flips": 206,
+  "dutta_flip_rate": 0.206,
+  "dutta_flip_ci95": [
+   0.1821,
+   0.2322
+  ],
+  "right_to_wrong": 136,
+  "wrong_to_right": 70,
+  "mcnemar_p": 0.0,
+  "confident_n": 726,
+  "confident_changed": 145
+ }
+}
